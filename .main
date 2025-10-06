@@ -1,0 +1,31 @@
+{
+  "id": "xair_universal",
+  "name": "XAir",
+  "author": "Custom",
+  "description": "XAir – white outline with black border and blue interior letters, available for all aircraft.",
+  "aircraft": "all",
+  "textures": {
+    "base": "default",
+    "overlay": {
+      "type": "text",
+      "text": "XAIR",
+      "font": "Arial Black",
+      "size": 220,
+      "color": "#007BFF",
+      "outline": {
+        "color": "#FFFFFF",
+        "width": 6
+      },
+      "border": {
+        "color": "#000000",
+        "width": 3
+      },
+      "position": {
+        "x": 0.5,
+        "y": 0.2
+      },
+      "alignment": "center"
+    }
+  },
+  "version": 1.0
+}
