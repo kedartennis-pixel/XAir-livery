@@ -1,0 +1,32 @@
+{
+  "name": "XAir | XAR - A GeoFS Airline",
+  "author": "by Custom",
+  "description": "XAir – available for all official and AF267 addon aircraft. White outline, black border, blue interior letters.",
+  "liveries": [
+    { "aircraft": "a320", "name": "XAir A320", "url": "https://raw.githubusercontent.com/YourUser/GeoFS-XAir/main/xair_universal.json" },
+    { "aircraft": "b737", "name": "XAir B737", "url": "https://raw.githubusercontent.com/YourUser/GeoFS-XAir/main/xair_universal.json" },
+    { "aircraft": "b747", "name": "XAir B747", "url": "https://raw.githubusercontent.com/YourUser/GeoFS-XAir/main/xair_universal.json" },
+    { "aircraft": "b777", "name": "XAir B777", "url": "https://raw.githubusercontent.com/YourUser/GeoFS-XAir/main/xair_universal.json" },
+    { "aircraft": "b787", "name": "XAir B787", "url": "https://raw.githubusercontent.com/YourUser/GeoFS-XAir/main/xair_universal.json" },
+    { "aircraft": "a330", "name": "XAir A330", "url": "https://raw.githubusercontent.com/YourUser/GeoFS-XAir/main/xair_universal.json" },
+    { "aircraft": "e190", "name": "XAir E190", "url": "https://raw.githubusercontent.com/YourUser/GeoFS-XAir/main/xair_universal.json" },
+    { "aircraft": "crj900", "name": "XAir CRJ900", "url": "https://raw.githubusercontent.com/YourUser/GeoFS-XAir/main/xair_universal.json" },
+    { "aircraft": "a350", "name": "XAir A350", "url": "https://raw.githubusercontent.com/YourUser/GeoFS-XAir/main/xair_universal.json" },
+    { "aircraft": "c172", "name": "XAir C172", "url": "https://raw.githubusercontent.com/YourUser/GeoFS-XAir/main/xair_universal.json" },
+    { "aircraft": "sr22", "name": "XAir SR22", "url": "https://raw.githubusercontent.com/YourUser/GeoFS-XAir/main/xair_universal.json" },
+    { "aircraft": "f18", "name": "XAir F/A-18", "url": "https://raw.githubusercontent.com/YourUser/GeoFS-XAir/main/xair_universal.json" },
+    { "aircraft": "c17", "name": "XAir C17", "url": "https://raw.githubusercontent.com/YourUser/GeoFS-XAir/main/xair_universal.json" },
+    { "aircraft": "f22", "name": "XAir F22", "url": "https://raw.githubusercontent.com/YourUser/GeoFS-XAir/main/xair_universal.json" },
+    { "aircraft": "a380", "name": "XAir A380", "url": "https://raw.githubusercontent.com/YourUser/GeoFS-XAir/main/xair_universal.json" },
+
+    /* AF267 Extra Add-on Planes */
+    { "aircraft": "af267a220", "name": "XAir A220", "url": "https://raw.githubusercontent.com/YourUser/GeoFS-XAir/main/xair_universal.json" },
+    { "aircraft": "af267b757", "name": "XAir B757", "url": "https://raw.githubusercontent.com/YourUser/GeoFS-XAir/main/xair_universal.json" },
+    { "aircraft": "af267b767", "name": "XAir B767", "url": "https://raw.githubusercontent.com/YourUser/GeoFS-XAir/main/xair_universal.json" },
+    { "aircraft": "af267a319", "name": "XAir A319", "url": "https://raw.githubusercontent.com/YourUser/GeoFS-XAir/main/xair_universal.json" },
+    { "aircraft": "af267a321", "name": "XAir A321", "url": "https://raw.githubusercontent.com/YourUser/GeoFS-XAir/main/xair_universal.json" },
+    { "aircraft": "af267b717", "name": "XAir B717", "url": "https://raw.githubusercontent.com/YourUser/GeoFS-XAir/main/xair_universal.json" },
+    { "aircraft": "af267b727", "name": "XAir B727", "url": "https://raw.githubusercontent.com/YourUser/GeoFS-XAir/main/xair_universal.json" },
+    { "aircraft": "af267a340", "name": "XAir A340", "url": "https://raw.githubusercontent.com/YourUser/GeoFS-XAir/main/xair_universal.json" }
+  ]
+}
